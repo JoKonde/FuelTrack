@@ -1,0 +1,34 @@
+name: fluetrack
+description: "Application mobile de gestion logistique permettant d'automatiser le calcul volumétrique des cuves de carburant à partir des mesures de niveau, avec suivi des stocks, historique des consommations et génération de rapports."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  # Base locale SQLite (mode offline)
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  # Hash du mot de passe (ne pas stocker en clair)
+  crypto: ^3.0.6
+  # Mémoriser la session utilisateur connecté
+  shared_preferences: ^2.5.3
+  # Typo Manrope (design Navy Fuel)
+  google_fonts: ^6.2.1
+  # Format des dates dans l'historique
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
